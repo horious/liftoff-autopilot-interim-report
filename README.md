@@ -2,8 +2,8 @@
 
 Interim report, 30 December 2026.
 
-- English: [paper_en.pdf](paper_en.pdf)
-- 한국어: [paper_ko.pdf](paper_ko.pdf)
+- English: [read on GitHub](paper_en.md) · [PDF](paper_en.pdf)
+- 한국어: [GitHub에서 읽기](paper_ko.md) · [PDF](paper_ko.pdf)
 
 ## Summary
 
@@ -27,7 +27,7 @@ The report also lists what failed and where our own measurement procedure hid th
 
 - This is an interim report, not a peer-reviewed paper. Samples in phase 2 are small (1–17 flights per course).
 - No time was submitted to any leaderboard.
-- References [17] and [18] were checked only through a survey summary, not the original papers.
+- The 22 references were checked against arXiv, publisher, proceedings and repository pages on 30 December 2026. The Nature page of [1] could not be opened, so that entry and the statements about it rest on search results.
 - The text, figures and experiments were produced with an AI coding agent under the direction of one person, as described in Section 3 of the report.
 - Liftoff is a product of LuGus Studios. This project is unofficial and not affiliated with the studio. Game screenshots appear in Figures 4, 5 and 7.
 
@@ -35,8 +35,6 @@ The report also lists what failed and where our own measurement procedure hid th
 
 | File | Contents |
 |---|---|
-| `paper_en.pdf`, `paper_ko.pdf` | the report |
-| `paper_en.html`, `paper_ko.html`, `paper.css` | source of the report |
-| `figs/` | figures |
-| `figs.py`, `diagram.py`, `images.py` | scripts that made the figures (they read flight logs that are not in this repository) |
-| `build.sh` | HTML to PDF with headless Chrome |
+| `paper_en.md`, `paper_ko.md` | the report as Markdown |
+| `paper_en.pdf`, `paper_ko.pdf` | the report as PDF (10 pages, A4) |
+| `figs/` | figures used by the Markdown version |
